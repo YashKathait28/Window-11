@@ -1,0 +1,105 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Wallpaper */
+body {
+    height: 100vh;
+    width: 100vw;
+    background-image: url('bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    font-family: Segoe UI, Arial, sans-serif;
+}
+
+/* Desktop Icons */
+.icons {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px; /* space between icons */
+    color: white;
+    font-size: 14px;
+    text-align: center;
+}
+
+.icons div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80px; /* ensures text stays under icon */
+}
+
+.icons img {
+    width: 60px;
+    margin-bottom: 5px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.icons img:hover {
+    transform: scale(1.1);
+}
+
+.icons p {
+    margin: 0;
+    line-height: 1.2;
+    word-wrap: break-word;
+}
+
+
+/* Taskbar */
+.taskbar {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #ccc;
+    box-shadow: 0 -1px 6px rgba(0, 0, 0, 0.25);
+    z-index: 110;
+}
+.taskbar img {
+    height: 35px;
+    margin: 0 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.taskbar img:hover {
+    transform: scale(1.15);
+}
+
+/* Right Side of Taskbar */
+.right {
+    position: absolute;
+    right: 15px;
+    height: 70%;
+}
+
+/* Start Menu */
+.startmenu {
+    position: fixed;
+    bottom: -650px; /* Hidden at start */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    text-align: center;
+    transition: bottom 0.4s ease;
+    z-index: 200;
+}
+.startmenu img {
+    width: 100%;
+    border-radius: 10px;
+}
